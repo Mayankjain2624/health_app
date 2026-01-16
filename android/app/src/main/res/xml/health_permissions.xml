@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<health-permissions-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <permission name="androidx.health.connect.permission.READ_STEPS"/>
+    <permission name="androidx.health.connect.permission.READ_ACTIVE_CALORIES_BURNED"/>
+    <permission name="androidx.health.connect.permission.READ_EXERCISE"/>
+    <permission name="androidx.health.connect.permission.READ_HEART_RATE"/>
+    <permission name="androidx.health.connect.permission.READ_DISTANCE"/>
+    <permission name="androidx.health.connect.permission.READ_SPEED"/>
+</health-permissions-config>
